@@ -1,0 +1,210 @@
+DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شركة تصميم مواقع - نسخة احترافية</title>
+
+<!-- خط أيقونات مجاني -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* ===== الصفحة الأساسية ===== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #e0f7f7;
+    direction: rtl;
+    scroll-behavior: smooth;
+    color: #333;
+}
+
+/* ===== القائمة العلوية ===== */
+.navbar {
+    background: #00b3b3;
+    padding: 12px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    color: white;
+    margin: 0 18px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: #ffd;
+    transition: 0.3s;
+}
+
+/* ===== الهيدر ===== */
+header {
+    background: linear-gradient(135deg, #00b3b3, #00e0e0);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* ===== الأقسام ===== */
+section {
+    padding: 50px 20px;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    max-width: 650px;
+    text-align: center;
+    transform: translateY(50px);
+    opacity: 0;
+    transition: all 0.8s ease;
+}
+
+.card.visible {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.card i {
+    font-size: 40px;
+    color: #00b3b3;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background: #00b3b3;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #009999;
+    transition: 0.3s;
+}
+
+/* ===== زر واتساب العائم ===== */
+a.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 28px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    z-index: 1001;
+}
+
+a.whatsapp:hover {
+    background: #1ebe5d;
+}
+
+/* ===== تذييل الصفحة ===== */
+footer {
+    background: #00b3b3;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<!-- ===== القائمة ===== -->
+<header id="home">
+  <div class="navbar">
+    <a href="#home">الرئيسية</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#contact">تواصل معنا</a>
+  </div>
+  
+  <h1>شركة تصميم مواقع</h1>
+  <p>نصمم مواقع احترافية وحديثة ومتجاوبة مع جميع الأجهزة</p>
+</header>
+
+<!-- ===== قسم الخدمات ===== -->
+<section id="services">
+  <div class="card">
+    <i class="fas fa-laptop-code"></i>
+    <h2>تصميم مواقع</h2>
+    <p>إنشاء مواقع سريعة ومتجاوبة مع الموبايل وسهلة الاستخدام.</p>
+    <button>اطلب الآن</button>
+  </div>
+  <div class="card">
+    <i class="fas fa-shopping-cart"></i>
+    <h2>تطوير متاجر إلكترونية</h2>
+    <p>تصميم متاجر احترافية تزيد مبيعاتك وتساعد على نمو الأعمال.</p>
+    <button>تواصل معنا</button>
+  </div>
+</section>
+
+<!-- ===== قسم التواصل ===== -->
+<section id="contact">
+  <div class="card">
+    <i class="fas fa-comments"></i>
+    <h2>تواصل معنا</h2>
+    <p>اضغط على زر واتساب للتواصل الفوري معنا وطلب الخدمات.</p>
+    <a href="https://wa.me/201141211276?text=مرحبا%20اريد%20تصميم%20موقع%20الكتروني" target="_blank">
+      <button>واتساب</button>
+    </a>
+  </div>
+</section>
+
+<!-- ===== زر واتساب العائم ===== -->
+<a href="https://wa.me/201141211276?text=مرحبا%20اريد%20تصميم%20موقع%20الكتروني" class="whatsapp" target="_blank">💬</a>
+
+<!-- ===== تذييل الصفحة ===== -->
+<footer>
+  <p>© 2026 جميع الحقوق محفوظة - شركة تصميم مواقع</p>
+</footer>
+
+<!-- ===== سكربت التحريك عند التمرير ===== -->
+<script>
+const cards = document.querySelectorAll('.card');
+
+function showCards() {
+    const triggerBottom = window.innerHeight * 0.85;
+    cards.forEach(card => {
+        const cardTop = card.getBoundingClientRect().top;
+        if(cardTop < triggerBottom){
+            card.classList.add('visible');
+        }
+    });
+}
+
+window.addEventListener('scroll', showCards);
+window.addEventListener('load', showCards);
+</script>
+
+</body>
+</html>
